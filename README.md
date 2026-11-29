@@ -1,5 +1,5 @@
 
-<h3 align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=44&center=true&vCenter=true&width=1000&height=80&duration=3500&pause=1000&color=98FF98&background=00000000&lines=Hi,+I'm+Sruthi+K+👋;CSBS+Student+@+RIT;Web+Dev+%7C+UX+Design+%7C+Data+Analytics" /> </h3>
+<h3 align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=44&center=true&vCenter=true&width=1000&height=80&duration=3500&pause=1000&color=98FF98&background=00000000&lines=Hi,+I'm+Sruthi+K+👋;CSBS+Student+@+RIT;Web+Development+%7C+Data+Analytics" /> </h3>
 
 <p align="center">
   <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="350"/>
@@ -10,7 +10,7 @@
 🎓 **Computer Science & Business Systems Student**  
 🏫 Rajalakshmi Institute of Technology  
 
-🌐 Web Development • 🎨 UX Design • 📊 Data Analytics  
+🌐 Web Development • 📊 Data Analytics  
 
 </p>
 
